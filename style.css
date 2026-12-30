@@ -1,0 +1,76 @@
+body  
+{
+    margin: 0;
+    background-color: #fff8ef;
+    font-family: Arial, sans-serif;
+    color: #67472f;
+}
+header {
+    background-color: #f7d9b9;
+    width: 95%;
+    margin: 15px auto;
+    padding: 18px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo
+{
+font-size: 25px;
+font-weight: bold;
+}
+nav a
+{
+    color : #67472f;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+.banner {
+    background-color: #f7e3ce;
+    height: 400px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+    position:relative;
+    width: 95%;
+    box-sizing: border-box;
+    
+    
+}
+
+.banner-text {
+    width: 50%
+   
+}
+
+.banner img {
+    width: 40%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.thư-vien {
+    text-align: center;
+    padding: 60px; 
+    box-sizing: border-box;
+}
+
+.anh-meo {
+    display:flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.anh-meo img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid  #67472f;
+}
+
